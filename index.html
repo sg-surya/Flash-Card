@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flashcards Quiz - ML Basics</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="background-orbs">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <div class="app-container">
+        <header>
+            <h1>Machine Learning Basics</h1>
+            <div class="progress-container">
+                <span id="card-counter">Card 1 of 8</span>
+                <div class="score-badge">
+                    Score: <span id="score">0</span>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <div class="card-scene">
+                <div class="card" id="flashcard">
+                    <div class="card-face card-front">
+                        <div class="card-content">
+                            <span class="label">Question</span>
+                            <p id="question-text">What does supervised learning mean?</p>
+                        </div>
+                        <div class="hint-text">Click to flip</div>
+                    </div>
+                    <div class="card-face card-back">
+                        <div class="card-content">
+                            <span class="label">Answer</span>
+                            <p id="answer-text">Learning from labeled data to map inputs to outputs.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="summary-container hidden" id="summary-view">
+                <h2>Quiz Completed!</h2>
+                <div class="final-score">
+                    <span id="final-score-value">0</span> / <span id="total-cards">8</span>
+                </div>
+                <p id="feedback-text">Great job!</p>
+                <button id="restart-btn" class="btn primary-btn">Restart Quiz</button>
+            </div>
+
+            <div class="controls">
+                <div class="navigation-controls">
+                    <button id="prev-btn" class="btn secondary-btn" aria-label="Previous Card">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M15 18l-6-6 6-6" />
+                        </svg>
+                        Prev
+                    </button>
+                    <button id="flip-btn" class="btn primary-btn">Show Answer</button>
+                    <button id="next-btn" class="btn secondary-btn" aria-label="Next Card">
+                        Next
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M9 18l6-6-6-6" />
+                        </svg>
+                    </button>
+                </div>
+
+                <div class="knowledge-controls">
+                    <button id="unknown-btn" class="btn danger-btn">I didn't know</button>
+                    <button id="known-btn" class="btn success-btn">I knew it</button>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
